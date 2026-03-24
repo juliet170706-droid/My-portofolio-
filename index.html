@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicky Julia | Student & Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root { --accent: #8b5cf6; --bg: #030303; }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            color: #f8fafc;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Glassmorphism Classes */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--accent);
+            transform: translateY(-8px);
+        }
+
+        /* Nav Fix for Touch */
+        .safe-nav {
+            pointer-events: none;
+            background: linear-gradient(to bottom, rgba(3,3,3,0.9) 0%, transparent 100%);
+        }
+        .safe-nav div, .safe-nav a, .safe-nav button { pointer-events: auto; }
+
+        .text-gradient {
+            background: linear-gradient(to bottom right, #fff 30%, #a78bfa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .rating-star { color: #fbbf24; fill: #fbbf24; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: #030303; }
+        ::-webkit-scrollbar-thumb { background: #222; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+    </style>
+</head>
+<body>
+
+    <!-- NAV BAR - Clean & Non-Intrusive -->
+    <nav class="fixed w-full z-[100] top-0 left-0 safe-nav pt-4 px-6">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-black italic tracking-tighter">VJ<span class="text-purple-500">.</span></div>
+            <div class="flex items-center gap-4">
+                <div class="hidden md:flex bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-6 py-2 gap-6 text-[10px] font-bold uppercase tracking-widest text-gray-400">
+                    <a href="#about" class="hover:text-white transition-colors">About</a>
+                    <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                    <a href="#ratings" class="hover:text-white transition-colors">Ratings</a>
+                </div>
+                <a href="https://wa.me/0823757073" class="bg-purple-600 hover:bg-purple-500 text-white text-[10px] font-bold px-6 py-3 rounded-full transition-all shadow-lg shadow-purple-500/20">
+                    HIRE ME
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="min-h-screen flex items-center justify-center px-6 pt-20 relative overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-purple-600/10 blur-[120px] rounded-full"></div>
+        
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-purple-400 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+                    Aktif Mahasiswa @ STEI Yogyakarta
+                </div>
+                <h1 class="text-6xl md:text-8xl font-extrabold leading-none mb-6 text-gradient">
+                    Vicky <br> Julia
+                </h1>
+                <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-md font-light">
+                    Berfokus pada pengembangan diri, manajemen waktu, dan komunikasi lintas bahasa.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#ratings" class="px-8 py-4 bg-white text-black rounded-2xl font-bold hover:bg-purple-500 hover:text-white transition-all">Lihat Rating</a>
+                    <a href="#experience" class="px-8 py-4 border border-white/10 rounded-2xl font-bold hover:bg-white/5 transition-all">Riwayat Kerja</a>
+                </div>
+            </div>
+
+            <div class="relative justify-self-center" data-aos="zoom-in">
+                <div class="relative z-10 w-72 h-72 md:w-96 md:h-96">
+                    <img src="https://images.squarespace-cdn.com/content/v1/53b84000e4b093358043003a/1500473210343-A39B2Y88S4K3Y5I4W4Z4/vicky-julia.jpg" 
+                         alt="Vicky Julia" 
+                         class="w-full h-full object-cover rounded-[3rem] border-2 border-white/10 shadow-2xl">
+                    <!-- Overlay Info -->
+                    <div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-3xl" data-aos="fade-up" data-aos-delay="400">
+                        <div class="flex items-center gap-1 mb-1">
+                            <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                            <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                            <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                            <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                            <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        </div>
+                        <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">Top Rated Talent</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENTO SKILLS -->
+    <section id="about" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-6">
+            <div class="md:col-span-2 glass-card p-10 rounded-[3rem]">
+                <h3 class="text-2xl font-bold mb-4">Tentang Saya</h3>
+                <p class="text-gray-400 leading-relaxed">
+                    Saat ini saya mendedikasikan waktu sepenuhnya untuk studi di <b>STEI Yogyakarta</b>. Memiliki latar belakang sebagai pengajar yang membentuk karakter disiplin dan komunikatif saya.
+                </p>
+            </div>
+            <div class="glass-card p-10 rounded-[3rem] flex flex-col items-center justify-center text-center">
+                <i data-lucide="languages" class="w-10 h-10 text-purple-500 mb-4"></i>
+                <h4 class="font-bold">Multilingual</h4>
+                <p class="text-xs text-gray-500 mt-2 italic">Indo, Arab, Inggris</p>
+            </div>
+            <div class="glass-card p-10 rounded-[3rem] flex flex-col items-center justify-center text-center">
+                <i data-lucide="monitor" class="w-10 h-10 text-purple-500 mb-4"></i>
+                <h4 class="font-bold">IT Skills</h4>
+                <p class="text-xs text-gray-500 mt-2 italic">MS Office Expert</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="py-24 px-6 relative">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-black mb-16 text-center italic">PAST CAREER</h2>
+            <div class="glass-card p-8 md:p-12 rounded-[3rem] relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-6 opacity-10">
+                    <i data-lucide="briefcase" class="w-24 h-24"></i>
+                </div>
+                <span class="text-purple-400 text-xs font-bold tracking-widest uppercase">Ex-Pengajar • 1 Tahun (2023-2024)</span>
+                <h3 class="text-3xl font-bold mt-2 mb-4">Pondok Modern Al Amanah</h3>
+                <p class="text-gray-400 mb-8 leading-relaxed">
+                    Bertanggung jawab dalam membimbing santri, mengelola administrasi kegiatan mingguan, dan menjadi mentor Public Speaking 3 bahasa.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-4 py-2 rounded-xl bg-white/5 text-[10px] font-bold uppercase border border-white/5">Teaching</span>
+                    <span class="px-4 py-2 rounded-xl bg-white/5 text-[10px] font-bold uppercase border border-white/5">Event Management</span>
+                    <span class="px-4 py-2 rounded-xl bg-white/5 text-[10px] font-bold uppercase border border-white/5">Public Speaking</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RATING & TESTIMONIAL FEATURE -->
+    <section id="ratings" class="py-24 px-6 bg-white/[0.01]">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div>
+                    <h2 class="text-4xl font-black mb-4">Rating & Testimoni</h2>
+                    <p class="text-gray-500">Apa kata mereka tentang hasil pekerjaan saya sebelumnya.</p>
+                </div>
+                <button onclick="openReview()" class="px-6 py-3 bg-white/5 border border-white/10 rounded-2xl font-bold hover:bg-purple-600 hover:text-white transition-all flex items-center gap-2 text-sm">
+                    <i data-lucide="plus-circle" class="w-4 h-4"></i> Beri Rating
+                </button>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Testimonial 1 -->
+                <div class="glass-card p-8 rounded-[2.5rem]" data-aos="fade-up">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm italic mb-6">"Vicky memiliki kemampuan komunikasi yang luar biasa, terutama saat membimbing santri dalam berpidato bahasa Arab."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-purple-600/20 flex items-center justify-center font-bold text-purple-400">M</div>
+                        <div>
+                            <h4 class="text-sm font-bold">Mudir Pondok</h4>
+                            <p class="text-[10px] text-gray-500 uppercase tracking-widest">Al Amanah</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="glass-card p-8 rounded-[2.5rem]" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                        <i data-lucide="star" class="w-4 h-4 rating-star"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm italic mb-6">"Manajemen acaranya sangat terstruktur. Sangat teliti dalam menyusun dokumentasi kegiatan."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-purple-600/20 flex items-center justify-center font-bold text-purple-400">A</div>
+                        <div>
+                            <h4 class="text-sm font-bold">Admin Organisasi</h4>
+                            <p class="text-[10px] text-gray-500 uppercase tracking-widest">Pendidikan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Average Rating Card -->
+                <div class="bg-purple-600 p-8 rounded-[2.5rem] text-white flex flex-col items-center justify-center text-center" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="text-6xl font-black mb-2">5.0</h4>
+                    <div class="flex gap-1 mb-2">
+                        <i data-lucide="star" class="w-4 h-4 fill-white text-white"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-white text-white"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-white text-white"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-white text-white"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-white text-white"></i>
+                    </div>
+                    <p class="text-[10px] font-bold uppercase tracking-widest opacity-80">Rata-rata Rating Pekerjaan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-20 border-t border-white/5 text-center">
+        <h2 class="text-2xl font-bold mb-8 italic">Let's Connect.</h2>
+        <div class="flex justify-center gap-6 mb-12">
+            <a href="mailto:vickyjulia86@gmail.com" class="p-4 rounded-2xl bg-white/5 hover:bg-purple-600 transition-all">
+                <i data-lucide="mail"></i>
+            </a>
+            <a href="https://wa.me/0823757073" class="p-4 rounded-2xl bg-white/5 hover:bg-green-600 transition-all">
+                <i data-lucide="phone"></i>
+            </a>
+        </div>
+        <p class="text-[10px] font-bold text-gray-600 tracking-[0.5em] uppercase">&copy; 2024 VICKY JULIA • STEI YOGYAKARTA</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        lucide.createIcons();
+
+        function openReview() {
+            alert("Terima kasih! Fitur ini akan menghubungkan pemberi kerja ke formulir khusus atau kontak WhatsApp Vicky untuk memberikan testimoni resmi.");
+            window.location.href = "https://wa.me/0823757073?text=Halo Vicky, saya ingin memberikan rating/testimoni untuk pekerjaan Anda.";
+        }
+
+        // Smooth Nav Hide/Show
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                nav.style.transform = 'translateY(-100px)';
+            } else {
+                nav.style.transform = 'translateY(0)';
+            }
+            nav.style.transition = 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)';
+            lastScroll = currentScroll;
+        });
+    </script>
+</body>
+</html>
